@@ -59,6 +59,8 @@ next: /docs/head-unit/logcontrol/testtools
  - 212: Light up the instrument panel without sending CAN messages (for hardware testing)
  - 218: Instrument panel recording function enabled
  - 219: Instrument panel recording function is OFF
+ - 224: SR debugging, central control SR projection, ADAS
+ - 225: SR debugging, actual message display, ADASS
  - 257: Turn OFF light-related indicator lights
  - 258: Turn ON light-related indicator lights
  - 259: Turn OFF the ADAS indicator light
@@ -71,4 +73,7 @@ next: /docs/head-unit/logcontrol/testtools
  - 266: Enable non-261
  - 267: Disable 261
  - 268: Enable 261
+ - 278: Display the original racing mode (R4)
+ - 279: Display the Nürburgring style racing mode
  - Advanced testing
+   - Broadcast message

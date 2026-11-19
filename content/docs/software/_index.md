@@ -39,7 +39,7 @@ Telegram-канал по DiPlay и DiAuto: https://t.me/byd_localized
 ## Другое
 
 - Aurora Store (BYD Variant): https://github.com/kangrio/AuroraStore-BYD
-
+- BYD AEB Manager: https://github.com/EngMohamedKhamis/BYD-AEB-Manager
 
 ## Прошивки
 

@@ -16,7 +16,7 @@ Pre-requisites: [Hugo](https://gohugo.io/getting-started/installing/), [Go](http
 git clone https://github.com/byd-wiki/byd-wiki.github.io.git
 
 # Change directory
-cd hextra-starter-template
+cd byd-wiki.github.io
 
 # Start the server
 hugo mod tidy

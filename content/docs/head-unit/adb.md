@@ -11,7 +11,18 @@ next: /docs/head-unit/logcontrol
 
 ## Активация ADB
 
-Услуга платная, исполнителей можно найти в чате 
+Меню [LogControlAndTestTools](/docs/head-unit/logcontrol), в котором в том числе содержатся и настройки ADB, скрыто за QR-кодом. До ноября 2025 года QR-код сканировался за оплату, но в настоящее время выпущено несколько приложений, помогающих обойти QR-код:
+
+- [Di ADB Assistant v1.5.15](/apk/adb/Di_ADB_Assistant_1.5.15.apk)
+- [Didi Song Toolbox v1.3.0](/apk/adb/Didi_Song_Toolbox-v1.3.0.apk)
+- [DiLink5 ADB OPEN](/apk/adb/DiLink5-ADB-OPEN.apk)
+- [DiLink5 ADB ANAS](/apk/adb/DiLink5-ADB-ANAS.apk)
+- [DiLink3 BYDV3wadb.apk](/apk/adb/BYDV3wadb.apk) - только для DiLink v3
+
+Для открытия `ADB` нужно зайти в раздел **TestTools** и включить два режима как на фото ниже:
+![Раздел TestTools](./adb_open2.png "Раздел TestTools")
+
+Старый алгоритм (платное открытие `ADB`):
 
 1. Устанавливаем и запускаем программу для смены DNS - [dnschanger-1324.apk](/apk/dnschanger-1324.apk)
 2. В строке **DNS1** прописываем `180.76.76.76` и нажимаем **START**
@@ -21,13 +32,8 @@ next: /docs/head-unit/logcontrol
 {{< callout type="info" >}}
   Срок действия QR-кода 300 секунд, заранее договоритесь с исполнителем
 {{< /callout >}}
-6. После сканирования кода исполнителем, должно открыться меню LogControlAndTestTools (подробнее см. в [одноименном разделе](/docs/head-unit/logcontrol)):
-![Меню LogControlAndTestTools](./adb_open1.png "Меню LogControlAndTestTools")
 
-7. Заходим в раздел **TestTools** и включаем два режима как на фото ниже:
-![Раздел TestTools](./adb_open2.png "Раздел TestTools")
-
-После закрытия инженерного меню обратно в него можно попасть только через сканирование QR-кода. Режим ADB слетает при выполнении сброса к заводским настройкам. Если версия прошивки меньше 2606, то ADB не слетает при перезагрузке и обновлении прошивки на более новую версию.
+Режим `ADB` слетает при выполнении сброса к заводским настройкам, а также, если версия прошивки 2026 и старше, то и при перезагрузке планшета.
 
 
 ## ADB и прошивка 2606+

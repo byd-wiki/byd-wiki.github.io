@@ -41,7 +41,19 @@ adb shell pm enable com.byd.otaupdate
 
 ## Ошибка установки OTA
 
-Иногда после установки `OTA` возникает ошибка:
+1. Система видит новую `OTA`, но скачивание намертво висит на "*Downloading update package 0%*":
+
+Причина: В прошивках 2602+ системный загрузчик (`com.byd.otaupdate`) требует сотовый канал телематики (`APN3`). На родной eSIM за пределами Китая он не работает, поэтому по Wi-Fi машина видит версию, но скачивание блокирует. Решение - подменить загрузчик на версию без проверки `APN3`:
+
+- Открываем [ADB](/docs/head-unit/adb)
+- Устанавливаем на ГУ утилиту [OTA Tool](/apk/OTA_Tool.apk), при первом запуске разрешаем приложению доступ к отладке ADB
+- В приложении нажимаем по очереди:
+  - Clear OTA cache (очистит зависший кэш)
+  - Install old working OTA downloader (ставит загрузчик без проверки APN3). Если появляется сообщение "FAILED — Staged installation was not accepted: Success. Reboot device...", то это является нормальным состоянием на данном этапе
+- Перезагружаем ГУ путем удержания в течение 10-15 секунд регулятора громкости на центральной консоли
+- Снова запускаем процедуру проверки обновлений (`OTA`).
+
+2. Установка `OTA` завершается с ошибкой:
 
 {{< callout type="error" >}}
   Upgrading failed. Please try again. If the second try still fails, please contract the official customer service hotline 400-830-3666 or the authorized service store

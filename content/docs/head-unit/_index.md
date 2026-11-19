@@ -84,3 +84,14 @@ adb shell settings put global bluetooth_disabled_profiles 202803
 {{< callout type="important" >}}
 Значение `51` успешно восстановило работу Bluetooth на конкретном BYD с DiLink 5. Оно не является подтверждённым универсальным заводским значением для всех автомобилей BYD. На других машинах сначала проверять исходную конфигурацию. После изменения дополнительно проверить работу BLE-ключей, если они используются.
 {{< /callout >}}
+
+
+### The car is NOT from official export
+
+![The car is NOT from official export](./not_official.png "The car is NOT from official export")
+
+Данное сообщение появляется при каждом включении авто на прошивках версии 2606 и выше. Для автоматической его отмены можно воспользоваться командой:
+
+```sh
+adb shell pm uninstall -k --user 0 com.byd.vehicledialog
+```
